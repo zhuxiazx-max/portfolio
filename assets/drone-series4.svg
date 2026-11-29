@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t">
+  <title id="t">Stylized illustration of a quadcopter drone</title>
+  <rect width="1200" height="600" fill="#E8E8E3"/>
+  <!-- ground shadow -->
+  <ellipse cx="600" cy="540" rx="360" ry="26" fill="#16161A" opacity="0.10"/>
+
+  <!-- arms -->
+  <g stroke="#16161A" stroke-width="22" stroke-linecap="round">
+    <line x1="600" y1="300" x2="370" y2="205"/>
+    <line x1="600" y1="300" x2="830" y2="205"/>
+    <line x1="600" y1="300" x2="370" y2="395"/>
+    <line x1="600" y1="300" x2="830" y2="395"/>
+  </g>
+
+  <!-- propeller guards, blades and motors -->
+  <g id="rotor-back">
+    <ellipse cx="370" cy="205" rx="175" ry="82" fill="none" stroke="#16161A" stroke-width="7"/>
+    <ellipse cx="370" cy="205" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(14 370 205)"/>
+    <ellipse cx="370" cy="205" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(-166 370 205)"/>
+    <circle cx="370" cy="205" r="22" fill="#16161A"/>
+    <circle cx="370" cy="205" r="8" fill="#F4F4F1"/>
+  </g>
+  <g>
+    <ellipse cx="830" cy="205" rx="175" ry="82" fill="none" stroke="#16161A" stroke-width="7"/>
+    <ellipse cx="830" cy="205" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(-14 830 205)"/>
+    <ellipse cx="830" cy="205" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(166 830 205)"/>
+    <circle cx="830" cy="205" r="22" fill="#16161A"/>
+    <circle cx="830" cy="205" r="8" fill="#F4F4F1"/>
+  </g>
+
+  <!-- body -->
+  <rect x="470" y="228" width="260" height="170" rx="46" fill="#16161A"/>
+  <rect x="490" y="244" width="220" height="30" rx="15" fill="#F4F4F1" opacity="0.10"/>
+  <!-- status light -->
+  <circle cx="600" cy="262" r="9" fill="#C2410C"/>
+  <!-- camera module -->
+  <rect x="540" y="330" width="120" height="86" rx="26" fill="#16161A" stroke="#F4F4F1" stroke-width="4" opacity="0.98"/>
+  <circle cx="600" cy="372" r="30" fill="#0b0b0e" stroke="#C2410C" stroke-width="5"/>
+  <circle cx="600" cy="372" r="14" fill="#2a2a31"/>
+  <circle cx="592" cy="364" r="4.5" fill="#F4F4F1" opacity="0.8"/>
+  <!-- landing feet -->
+  <g stroke="#16161A" stroke-width="12" stroke-linecap="round">
+    <line x1="520" y1="394" x2="500" y2="438"/>
+    <line x1="680" y1="394" x2="700" y2="438"/>
+  </g>
+
+  <!-- front rotors (closer to viewer) -->
+  <g>
+    <ellipse cx="370" cy="395" rx="175" ry="82" fill="none" stroke="#16161A" stroke-width="7"/>
+    <ellipse cx="370" cy="395" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(-14 370 395)"/>
+    <ellipse cx="370" cy="395" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(166 370 395)"/>
+    <circle cx="370" cy="395" r="22" fill="#16161A"/>
+    <circle cx="370" cy="395" r="8" fill="#F4F4F1"/>
+  </g>
+  <g>
+    <ellipse cx="830" cy="395" rx="175" ry="82" fill="none" stroke="#16161A" stroke-width="7"/>
+    <ellipse cx="830" cy="395" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(14 830 395)"/>
+    <ellipse cx="830" cy="395" rx="150" ry="11" fill="#16161A" opacity="0.18" transform="rotate(-166 830 395)"/>
+    <circle cx="830" cy="395" r="22" fill="#16161A"/>
+    <circle cx="830" cy="395" r="8" fill="#F4F4F1"/>
+  </g>
+</svg>
