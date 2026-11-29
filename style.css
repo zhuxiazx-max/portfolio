@@ -75,8 +75,9 @@ footer.site { border-top: 1px solid var(--line); padding: 32px 0; }
 .media-grid .media { position: relative; background: #e8e8e3; }
 .media-grid .media video, .media-grid .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .media-grid .media.tall { grid-column: 2; grid-row: 1 / span 2; aspect-ratio: 1182 / 1734; }
+.media-grid.three { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 600px) {
-  .media-grid { grid-template-columns: 1fr; }
+  .media-grid, .media-grid.three { grid-template-columns: 1fr; }
   .media-grid .media { aspect-ratio: 4 / 3; }
   .media-grid .media.tall { grid-column: auto; grid-row: auto; aspect-ratio: 1182 / 1734; }
 }
