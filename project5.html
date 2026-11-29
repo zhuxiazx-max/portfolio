@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mecanum Cybertruck — Zhu Xia</title>
+  <meta name="description" content="A Keyestudio KS3029 mecanum robot driven like a drone with a real RC radio, in a 3D-printed Cybertruck body.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zhu Xia</a>
+      <nav>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap proj-head">
+      <a class="label" href="index.html#work">← All work</a>
+      <h1>Mecanum Cybertruck</h1>
+      <p style="max-width:56ch;color:#3a3a40;font-size:19px;">A Keyestudio KS3029 mecanum robot driven like a drone with a real RC radio, wearing a 3D-printed Cybertruck body.</p>
+      <div class="meta">
+        <div><span class="label">Company</span><br>Private</div>
+      </div>
+    </div>
+
+    <div class="wrap"><div class="proj-cover"><img src="assets/mecanum-hero.webp" alt="Yellow and black 3D-printed Cybertruck body with a glowing front light bar on a mecanum robot"></div></div>
+
+    <section>
+      <div class="wrap step">
+        <h2><span class="label">Overview</span>What it is</h2>
+        <div>
+          <p>MicroPython firmware for the Keyestudio KS3029 4WD mecanum robot, built around a Raspberry Pi Pico. A normal RC radio and an SBUS receiver drive the robot like a drone, with Mode 2 sticks, an arm switch and failsafe.</p>
+          <p style="margin-top:16px;">The robot wears a two-colour 3D-printed Cybertruck body with a light bar at the front.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap step">
+        <h2><span class="label">Role</span>My contribution</h2>
+        <ul>
+          <li>Wrote the firmware: SBUS input, drive mixer, arming and failsafe, LED status and a drive recorder.</li>
+          <li>Car-like steering, so the robot keeps moving through a turn instead of stopping to spin.</li>
+          <li>Printed and assembled the two-colour Cybertruck body.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="media-grid">
+          <div class="media"><img src="assets/mecanum-chassis.webp" alt="Pico, SBUS receiver and 18650 battery pack on the KS3029 chassis" loading="lazy"></div>
+          <div class="media"><img src="assets/mecanum-bodies.webp" alt="Yellow and black versions of the 3D-printed body" loading="lazy"></div>
+          <div class="media tall" style="aspect-ratio:940/1054;"><img src="assets/mecanum-radio.webp" alt="Driving the robot with a Jumper T12 radio" loading="lazy"></div>
+        </div>
+        <p class="label" style="margin-top:12px;">Electronics on the chassis, the yellow and black body versions, and driving it with a radio.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="media">
+          <video src="assets/mecanum-video.mp4" controls playsinline preload="metadata" poster="assets/mecanum-hero.webp" style="aspect-ratio:16/9;"></video>
+        </div>
+        <p class="label" style="margin-top:12px;">The robot in action.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap step">
+        <h2><span class="label">Reflection</span>Challenges</h2>
+        <div>
+          <ul>
+            <li>Making a toy robot drive like a drone: smooth, slew-limited control and car-like steering.</li>
+            <li>Safe arming and failsafe, so the robot stops when the radio link is lost.</li>
+            <li>Printing the body in two colours: about 2 days 4 hours with tree supports and 1065 filament changes.</li>
+            <li>Powering the LED strip within the sensor shield's 5 V budget, with the current capped in software.</li>
+          </ul>
+          <img src="assets/mecanum-slicer.webp" alt="The body in the slicer with tree supports" loading="lazy" style="width:100%;display:block;margin-top:24px;">
+          <p style="margin-top:24px;">Source code: <a href="https://github.com/zhuxiazx-max/ks3029-pico-mecanum-sbus" target="_blank" rel="noopener" style="color:var(--accent);">GitHub</a>. Build video: <a href="https://youtu.be/sBFCQ7uvDys" target="_blank" rel="noopener" style="color:var(--accent);">YouTube</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap"><span class="label">© 2026 Zhu Xia</span></div>
+  </footer>
+</body>
+</html>
